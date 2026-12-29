@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Scam Message Checker</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <p class="eyebrow">CodeStorm X · defensive prototype</p>
+      <h1>Scam Message Checker</h1>
+      <p class="lede">Paste a suspicious SMS, email, or chat. The checker explains warning signs and safer next steps. It does not attack anything.</p>
+    </header>
+
+    <p id="disclaimer" class="disclaimer"></p>
+    <p id="banner" class="banner" hidden></p>
+
+    <section class="layout">
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Paste a message</h2>
+          <button type="button" id="reset-btn" class="ghost">Reset demo data</button>
+        </div>
+        <div id="sample-list" class="samples"></div>
+        <label>
+          Message text
+          <textarea id="message" rows="8" placeholder="Paste the suspicious message here."></textarea>
+        </label>
+        <button type="button" id="check-btn">Check warning signs</button>
+      </div>
+
+      <div class="panel">
+        <h2>Result</h2>
+        <div id="result" class="result empty">No message checked yet.</div>
+        <h2>Recent checks</h2>
+        <div id="history-list"></div>
+      </div>
+    </section>
+
+    <script src="./static-api.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
