@@ -1,0 +1,16 @@
+{
+  "name": "codestorm-x-scam-message-checker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Defensive Scam Message Checker for CodeStorm X. Explains warning signs and safer next steps. No paid API key.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
