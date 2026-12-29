@@ -1,0 +1,38 @@
+{
+  "disclaimer": "This checker explains warning signs in a pasted message. It does not confirm that a sender is genuine, and it does not replace a bank, police, or official helpline.",
+  "samples": [
+    {
+      "id": "sample-otp",
+      "title": "Urgent account lock",
+      "riskHint": "high",
+      "message": "URGENT: Your bank account will be locked today. Verify immediately by sharing the OTP we just sent. Click http://secure-bank-verify.example and enter your password."
+    },
+    {
+      "id": "sample-prize",
+      "title": "Unexpected prize",
+      "riskHint": "high",
+      "message": "Congratulations! You won a lottery prize of Rs 50,000. Pay a small processing fee with gift cards and keep this secret. Reply with your UPI PIN to receive the money."
+    },
+    {
+      "id": "sample-parcel",
+      "title": "Parcel fee link",
+      "riskHint": "medium",
+      "message": "Your parcel is on hold. Pay the customs fee now at http://bit.ly/parcel-fee-demo or the package will be returned."
+    },
+    {
+      "id": "sample-safe",
+      "title": "Library hours note",
+      "riskHint": "low",
+      "message": "Central Campus Library will close at 6 pm on Friday for maintenance. Please return due books at the front desk. No payment is required."
+    }
+  ],
+  "history": [
+    {
+      "id": "hist-1",
+      "checkedAt": "2026-12-28T19:05:00",
+      "risk": "high",
+      "preview": "URGENT: Your bank account will be locked today...",
+      "signCount": 4
+    }
+  ]
+}
